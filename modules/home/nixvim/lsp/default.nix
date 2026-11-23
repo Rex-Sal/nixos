@@ -28,7 +28,8 @@
                   enable = true;
                   package = pkgs.swi-prolog;
                 };
-                pylyzer.enable = true;
+                pyright.enable = true;
+                #pylyzer.enable = true;
                 #ruby_lsp.enable = true;
                 #ruff.enable = true;
                 rust_analyzer = {
