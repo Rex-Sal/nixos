@@ -79,6 +79,8 @@ in
         inputs.zen-browser.packages."${pkgs.stdenv.hostPlatform.system}".default # default, beta, twilight, or twilight-official
         xwayland-satellite-packages
         devenv
+        diffutils
+        uutils-diffutils
 
         alacritty            
         inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
