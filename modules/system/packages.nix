@@ -54,6 +54,7 @@ in
         mkvtoolnix
         mpv
         picard
+        thorium-reader
         vlc
         yt-dlp 
         #------------------------------------
