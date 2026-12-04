@@ -1,6 +1,7 @@
 {
     imports = [ 
 	      ./connect.nix
+        ./devenv/devenv-build.nix
 	      ./git.nix
 	      ./kitty.nix
         ./librewolf.nix
@@ -9,6 +10,7 @@
 	      ./nixvim/default.nix
         ./noctalia/noctalia.nix
 	      ./starship/starship.nix
+        #./starship/toggle/starship-toggle.nix
         #./steam.nix
 	      #./swayidle.nix
     	  ./tmux.nix
@@ -19,6 +21,7 @@
 		    username = "rxsl";
 		    homeDirectory = "/home/rxsl";
 		    stateVersion = "26.05";
+
 	  };
     services.udiskie = {
         enable = true;
@@ -50,6 +53,7 @@
         platformTheme.name = "gtk";
         style.name = "adwaita-dark";
     };
+
     
 }
 

@@ -1,5 +1,5 @@
 #! /usr/bin/env bash
-LOCALE="$HOME/nix/home/starship/"
+LOCALE="$HOME/nix/modules/home/starship/"
 if [ ! -e "$LOCALE" ]; then
     echo "Error: nixos config not found. Aborting"
     exit 1
