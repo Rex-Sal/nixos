@@ -1,7 +1,6 @@
 {
     imports = [ 
 	      ./connect.nix
-        ./devenv/devenv-build.nix
 	      ./git.nix
 	      ./kitty.nix
         ./librewolf.nix
@@ -21,6 +20,11 @@
 		    username = "rxsl";
 		    homeDirectory = "/home/rxsl";
 		    stateVersion = "26.05";
+
+        file.".local/bin/devenv-build" = {
+            source = ./devenv/devenv-build.sh;
+            executable = true;
+        };
 
 	  };
     services.udiskie = {

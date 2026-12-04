@@ -2,7 +2,47 @@
 #! nix-shell -i bash -p bash
 
 
-directory=./
+# First checks
+
+# Initialize array of builds
+declare -a configs=()
+
+directory=$HOME/nix/modules/home/devenv/
+
+for file in "$directory"/*.nix
+do
+    configs+=( "$(echo $file | sed 's/^.\{3\}//')" )
+done
+
+
+
+
+
+input="$1"
+case "$input" in
+    "list" | "help" | "")
+        list_files()
+        ;;
+    "python")
+        complete_build "$1" "$2"
+        ;;
+    *)
+        echo "Incorrect Input"
+        list_files
+        ;;
+esac
+
+
+
+
+
+
+
+# Check the user arguments
+location=./"$2"
+
+
+
 list_files(){
     echo "Available devenv environments:"
     echo
@@ -24,21 +64,3 @@ complete_build(){
         echo "done"
     fi
 }
-
-# Check the user arguments
-input="$1"
-location=./"$2"
-
-case "$input" in
-    "-l")
-        list_files
-        ;;
-    "python")
-        complete_build "$1" "$2"
-        ;;
-    *)
-        echo "Incorrect Input"
-        list_files
-        ;;
-esac
-
