@@ -17,7 +17,7 @@
   };
 
   enterShell = ''
-    echo "🐍 Python development environment ready!"
+    echo "Entering python development environment"
     python --version
     pip --version
   '';

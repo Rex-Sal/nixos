@@ -47,8 +47,8 @@
   enterShell = ''
     echo "Python Jupyter development environment"
     echo "Python: $(python --version)"
-    echo "Start Notebook with: notebook"
-    echo "Start JupyterLab with: lab"
+    echo "Jupyter Notebook: notebook"
+    echo "JupyterLab: lab"
   '';
 }
 
